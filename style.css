@@ -1,0 +1,18 @@
+body{
+    background: lightcoral;
+    align-items: center;
+}
+
+#myCanvas{
+   background-color: white;
+   border: 5px solid black;
+   margin-top: 4px;
+}
+
+h1{
+    background-color: blue;
+}
+
+p{
+    background-color: aqua;
+}
